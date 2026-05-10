@@ -1,0 +1,41 @@
+# ─────────── Python ───────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# ─────────── Virtual environments ───────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─────────── Streamlit ───────────
+.streamlit/secrets.toml
+
+# ─────────── IDE / editors ───────────
+.vscode/
+.idea/
+*.swp
+*~
+.spyder*
+
+# ─────────── OS files ───────────
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ─────────── Logs & temp ───────────
+*.log
+*.tmp
+.cache/
+
+# ─────────── Personal / local data ───────────
+local_*
+private_*
+*.local.csv
