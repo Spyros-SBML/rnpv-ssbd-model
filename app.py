@@ -22,6 +22,7 @@ from model import (
     DEFAULT_SCENARIOS, NAM_LEVELS,
     compute_all, sensitivity_one_way,
 )
+from branding import inject_css, render_logo_header
 
 
 # ============================================================
@@ -29,10 +30,22 @@ from model import (
 # ============================================================
 st.set_page_config(
     page_title="rNPV Model — SSbD / NAMs",
-    page_icon="📊",
+    page_icon="🧪",
     layout="wide",
     initial_sidebar_state="expanded",
+    menu_items={
+        "Get Help": None,
+        "Report a bug": None,
+        "About": (
+            "**rNPV Model — SSbD / NAMs**\n\n"
+            "MBA Διπλωματική Εργασία · Σπύρος Καρακίτσιος · "
+            "Ευρωπαϊκό Πανεπιστήμιο Κύπρου, 2026"
+        ),
+    },
 )
+
+# Custom CSS injection (μετά το set_page_config)
+inject_css()
 
 
 # ============================================================
@@ -460,6 +473,12 @@ results_spec = compute_all(scenarios, nam_levels, spec, glob)
 # ============================================================
 # Header
 # ============================================================
+render_logo_header(
+    meta_html=(
+        "<strong>MBA Thesis 2026</strong><br/>"
+        "Σπύρος Καρακίτσιος · Ευρωπαϊκό Πανεπιστήμιο Κύπρου"
+    )
+)
 st.title(t("title", lang))
 st.caption(t("subtitle", lang))
 

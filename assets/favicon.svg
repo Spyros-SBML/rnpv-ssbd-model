@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" width="56" height="56">
+  <!-- Hexagon με Δ (το ίδιο μοτίβο με το logo, σκέτο) -->
+  <polygon points="28,4 50,16 50,40 28,52 6,40 6,16"
+           fill="#1F3864" stroke="#1F3864" stroke-width="2"/>
+  <text x="28" y="38" font-family="Georgia, 'Times New Roman', serif"
+        font-size="26" font-weight="700" fill="#FFFFFF"
+        text-anchor="middle">Δ</text>
+</svg>

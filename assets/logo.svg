@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <!-- Icon: hexagon (chemistry) με Δ (delta = κύριος δείκτης ΔrNPV) μέσα -->
+  <g transform="translate(8, 12)">
+    <!-- Hexagon outline (benzene-style ring) -->
+    <polygon points="28,4 50,16 50,40 28,52 6,40 6,16"
+             fill="#FFFFFF" stroke="#1F3864" stroke-width="2.5"/>
+    <!-- Inner accent dots στις γωνίες (μοριακή αναπαράσταση) -->
+    <circle cx="28" cy="4" r="2.5" fill="#1F3864"/>
+    <circle cx="50" cy="16" r="2.5" fill="#1F3864"/>
+    <circle cx="50" cy="40" r="2.5" fill="#1F3864"/>
+    <circle cx="28" cy="52" r="2.5" fill="#1F3864"/>
+    <circle cx="6" cy="40" r="2.5" fill="#1F3864"/>
+    <circle cx="6" cy="16" r="2.5" fill="#1F3864"/>
+    <!-- Δ μέσα στο εξάγωνο (το «Δ» του ΔrNPV) -->
+    <text x="28" y="38" font-family="Georgia, 'Times New Roman', serif"
+          font-size="22" font-weight="700" fill="#E69138"
+          text-anchor="middle">Δ</text>
+  </g>
+  <!-- Text: rNPV title -->
+  <text x="76" y="38" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif"
+        font-size="26" font-weight="700" fill="#1F3864"
+        letter-spacing="-0.5">rNPV</text>
+  <!-- Subtitle: SSbD · NAMs -->
+  <text x="76" y="56" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif"
+        font-size="11" font-weight="500" fill="#5A6370"
+        letter-spacing="1.2">SSbD · NAMs · MBA</text>
+</svg>
